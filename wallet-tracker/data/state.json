@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_attempt_at": "2026-12-08T22:26:23.290Z",
-  "last_success_at": "2026-12-08T22:26:23.290Z",
+  "last_attempt_at": "2026-12-09T07:42:23.962Z",
+  "last_success_at": "2026-12-09T07:42:23.962Z",
   "last_run_status": "partial",
-  "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
+  "last_error": "rpc_429",
   "rpc_url_host": "api.mainnet-beta.solana.com",
   "requests": 0,
   "wallets": {
@@ -65,7 +65,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-30T11:40:21.559Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -112,8 +112,8 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
-      "last_success_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
       "last_error": null
     },
     "6zMVSeukMUMKu5tDsECh4QMqrCRZqTbTvuawztFfwNti": {
@@ -174,7 +174,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -241,8 +241,8 @@
       "transfers_ignored": 6,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
-      "last_success_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
       "last_error": null
     },
     "5342xcbcC2ADhsRkqVTg952MVmNkKCAhKFQ7ACYfEXFZ": {
@@ -293,7 +293,7 @@
       "transfers_ignored": 5,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-12-05T10:46:35.742Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -370,9 +370,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
+      "last_error": "rpc_429"
     },
     "95ddWCEqs7bX1vAPFXgAxNKmYkCvpQFiurCk4KWg2AST": {
       "role": "solana",
@@ -462,7 +462,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -524,7 +524,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -561,7 +561,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -570,8 +570,8 @@
       "handle": "RunningClam",
       "rank": 10,
       "coverage": "partial",
-      "cursor": "4gBR9sn9Nn5a1P6qYyErmp7yupBPV3pgxYRi1nFd69653hUmg9VhiW6oYrndSfDpa46xRYaTKrfjQVdvLutBEASP",
-      "cursor_slot": 479117069,
+      "cursor": "44JBN2Xt2XqzDfeiM5ujKt9pzq5sLQ7Fd37LpcQsvD1yrGWHsPmzv1DBkgEjR91535ypJprKqvwy1wJBJ3y2KSMR",
+      "cursor_slot": 479262998,
       "cursor_initialized": true,
       "ata_cursors": {
         "YteDq28BDBobo4hAqVE3gtkSZ5EHSrULPD6zCWCvcEo": {
@@ -726,7 +726,7 @@
         }
       },
       "ata_capped": true,
-      "ata_total": 317,
+      "ata_total": 323,
       "history_gap": false,
       "skipped_unparsed": 0,
       "unparsed_attempts": {
@@ -735,8 +735,8 @@
       "transfers_ignored": 8,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
-      "last_success_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
       "last_error": null
     },
     "7zs3Cda5C8XWadmFKKfuPyXpo78F5AFY6RXQ3Ec5p9k7": {
@@ -792,18 +792,23 @@
           "initialized": true,
           "signature": "61E7Mde1vsHptpRXQx1vKzwRBvSJwv6ovzDRcj2K2mNZHTCRe5YdQ77nUsNRdumceY9SL51TxnHMyu7Xezzfry4D",
           "slot": null
+        },
+        "BmoNwqpv5NBNZP5jHBZAMrm9HqmvDo995mmzMtLYyXQ8": {
+          "initialized": true,
+          "signature": "N1kMonKJ9UTYNJRnKowhps5nvB7aLRNuXPUCLQGJ2AJEsrGDujWfRtSv1Xa46guv1udqEMWN3EhYXF7yv7UzNoD",
+          "slot": 447614926
         }
       },
       "ata_capped": true,
-      "ata_total": 21,
+      "ata_total": 20,
       "history_gap": true,
       "skipped_unparsed": 0,
       "unparsed_attempts": {},
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
-      "last_success_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
       "last_error": null
     },
     "8JTUiqPd1BQFhqsjrDxoWn38GnPqzGHiUoaJMJ4Lu5L3": {
@@ -844,7 +849,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -881,7 +886,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-09T18:50:43.040Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -953,9 +958,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-12-04T09:43:35.328Z",
-      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
+      "last_error": "rpc_429"
     },
     "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa": {
       "role": "solana",
@@ -1035,7 +1040,7 @@
       "transfers_ignored": 9,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-11T22:02:22.590Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -1044,8 +1049,8 @@
       "handle": "fmpumpguy",
       "rank": 16,
       "coverage": "partial",
-      "cursor": "3mCpY7bnzg2Grtt7bXikgZ2xMNkXwFCsFN9oFrs16Pb32UB23eMwwg62NY9CvtvWrhRxgR6pYbf9YdgXE9FdiHJ9",
-      "cursor_slot": 479047556,
+      "cursor": "3KdheevyhbbSoAMCthCA5uFRmJJpdNqXTu3tpdL3PYfSPb6xPwqPdS1oZ7p5N2ie7Yh8xHkqxGCVD97QJJDKQBMg",
+      "cursor_slot": 479288191,
       "cursor_initialized": true,
       "ata_cursors": {
         "CdWEEFXjAaaRp4Td9px9oaL3pimuYZstDaz13VYGznW": {
@@ -1107,8 +1112,8 @@
       "transfers_ignored": 13,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
-      "last_success_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
       "last_error": null
     },
     "EK1S8aEpTVdZkdbrrNbpuWve1G3t8GzKP5k4R5eNgiVV": {
@@ -1174,8 +1179,8 @@
       "transfers_ignored": 8,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T22:26:23.290Z",
-      "last_success_at": "2026-12-08T22:26:23.290Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
       "last_error": null
     },
     "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA": {
@@ -1236,7 +1241,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-19T03:31:58.268Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -1245,8 +1250,8 @@
       "handle": "RareDualJay",
       "rank": 19,
       "coverage": "partial",
-      "cursor": "3Pw7SxJ25YyuFG5GjVq6YPJ3s2V8RgerW8CvLpfrYLPt3M5zPabFA8nd8bkPsqZ9uEEum3xjMzRMbckprxYsmJP9",
-      "cursor_slot": 478963296,
+      "cursor": "tYjXg3oeHBba7EFQnmPqxPaeVTC81myeoxzkPjyhVrWqYvzugaGjzikarXgUvQZ2ES8VrvTMTmnWdpzhZXgiSTG",
+      "cursor_slot": 479284294,
       "cursor_initialized": true,
       "ata_cursors": {
         "51CVtTRSoXs9yevaJsGuxuczjjmcYE8X4MoaHbfdeUc": {
@@ -1311,16 +1316,16 @@
         }
       },
       "ata_capped": true,
-      "ata_total": 584,
+      "ata_total": 592,
       "history_gap": false,
       "skipped_unparsed": 0,
       "unparsed_attempts": {},
       "transfers_ignored": 2,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
-      "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "scan_budget_exhausted"
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
+      "last_error": null
     },
     "EQzKEoRW2QEt2Y98jrpioq6DojKSg54EimMYy958otsR": {
       "role": "solana",
@@ -1380,9 +1385,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
-      "last_error": "rpc_429"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "CzxduG9P5xVdWNsJxzjhCUsnv1N3nvZjwwNpVBneu8jb": {
       "role": "solana",
@@ -1417,7 +1422,7 @@
       "transfers_ignored": 5,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-10T17:53:42.246Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -1504,15 +1509,15 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
-      "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "scan_budget_exhausted"
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
+      "last_error": null
     },
     "9WRtahaNqUYcYh1Ujx5DRnRcrrN8a9o77R6thAxyc41d": {
       "role": "solana",
       "handle": "22222222",
       "rank": 23,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "25Xk2ivRSp3KLsPRes63SEPASPYabBundk63S7EujwmaUwvdpBooC9B7uggQZop73bkoTPtr6CLk91TT8HKR5MBH",
       "cursor_slot": 466596718,
       "cursor_initialized": true,
@@ -1613,9 +1618,9 @@
       "transfers_ignored": 82,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
-      "last_success_at": "2026-12-07T09:53:17.930Z",
-      "last_error": "rpc_429"
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
+      "last_error": null
     },
     "HLLmfX1M39GuG5dZf4QEPknFZKtV1cWEwXR55PoyHPir": {
       "role": "solana",
@@ -1680,9 +1685,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
-      "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "scan_budget_exhausted"
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
+      "last_error": null
     },
     "7iEZe18xKy8Ei1wvsTcgohrG5MTaGNUBnmpTtze53zQH": {
       "role": "solana",
@@ -1762,7 +1767,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -1824,7 +1829,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -1832,7 +1837,7 @@
       "role": "solana",
       "handle": "OmakaseOnly",
       "rank": 27,
-      "coverage": "partial",
+      "coverage": "error_cursor_kept",
       "cursor": "4VVjHpZ1956j2S7bGiyqYpyKjnRomuM16nUtcJCyhy3p1MmQrSboGZjaXvszFyf5sAGxuq6q6qgzq1hHRFxRyFJT",
       "cursor_slot": 466633404,
       "cursor_initialized": true,
@@ -1891,9 +1896,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
       "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "scan_budget_exhausted"
+      "last_error": "rpc_429"
     },
     "Cqu5uKfKh6mSfqasYKGDYghGc7J54FAp9WCus9QnQSsR": {
       "role": "solana",
@@ -1953,9 +1958,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
-      "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "scan_budget_exhausted"
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
+      "last_error": null
     },
     "HBu2sMsPifjqNVtxpF1PvmkuMoDHtuZqdEUj4Fc2Ey5K": {
       "role": "solana",
@@ -2030,11 +2035,11 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-08T10:57:58.359Z",
-      "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "scan_budget_exhausted"
+      "last_attempt_at": "2026-12-09T07:42:23.962Z",
+      "last_success_at": "2026-12-09T07:42:23.962Z",
+      "last_error": null
     }
   },
   "pool_error": null,
-  "rpc_requests": 227
+  "rpc_requests": 378
 }
