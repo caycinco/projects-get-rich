@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "last_attempt_at": "2026-12-10T14:31:25.522Z",
-  "last_success_at": "2026-12-10T14:31:25.522Z",
+  "last_attempt_at": "2026-12-11T07:38:32.206Z",
+  "last_success_at": "2026-12-11T07:38:32.206Z",
   "last_run_status": "partial",
-  "last_error": "The operation was aborted due to timeout",
+  "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
   "rpc_url_host": "api.mainnet-beta.solana.com",
   "requests": 0,
   "wallets": {
@@ -65,7 +65,7 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-30T11:40:21.559Z",
       "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
@@ -112,8 +112,8 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
       "last_error": null
     },
     "6zMVSeukMUMKu5tDsECh4QMqrCRZqTbTvuawztFfwNti": {
@@ -174,15 +174,15 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "rpc_429"
     },
     "EUEvVyv5iuvTKvdCNKwkQS9yVGuHwy1NgRPqo8rkFkza": {
       "role": "solana",
       "handle": "TheMilesBron",
       "rank": 4,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "3QY81uFXZXN5ijfbKnmCtk7dUvaXNiMLHhYTkWmkPEus6xcZSxFQ9No6EtGoWPx5mqWmaxBqrSxoqAHux1XqLCUk",
       "cursor_slot": null,
       "cursor_initialized": true,
@@ -241,9 +241,9 @@
       "transfers_ignored": 6,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T23:29:03.719Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "5342xcbcC2ADhsRkqVTg952MVmNkKCAhKFQ7ACYfEXFZ": {
       "role": "solana",
@@ -293,9 +293,9 @@
       "transfers_ignored": 5,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-12-05T10:46:35.742Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "AH75Bn6QHSt5K2Ad4p1otns3JTwpSJWZTwiwKWNhmnKx": {
       "role": "solana",
@@ -370,9 +370,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "95ddWCEqs7bX1vAPFXgAxNKmYkCvpQFiurCk4KWg2AST": {
       "role": "solana",
@@ -462,9 +462,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "Fvkc2thk1YcAASdR2gi8uf9n67JW9Dqqr9iRd99MDhoB": {
       "role": "solana",
@@ -524,9 +524,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "Failed to query long-term storage; please try again"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "BaBvWTHsV29nkFXdnDdDCRATnGnp2qitge1ZkaSLeeoh": {
       "role": "solana",
@@ -561,17 +561,17 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "Dx2HdT2RWCXqPGdH964JhzrSGdGMRQVY7n2jEYZt9njF": {
       "role": "solana",
       "handle": "RunningClam",
       "rank": 10,
-      "coverage": "error_cursor_kept",
-      "cursor": "3CPkFJ8sn1CLbpe6uL9FAU1L7em9YMB1PKehPqBVzq1D9moqUUHsSTU5V5kZH5d5UP9fxEgNBvpmpxDfooYCtUy4",
-      "cursor_slot": 479372650,
+      "coverage": "partial",
+      "cursor": "odiBMkLGkea7FNEUFv1n695M54W8m2mS25hkZXLBHK45JKPeBLdDScgSPJLZFiv7Koo8hANdPsGHbfHEgNg9jTg",
+      "cursor_slot": 480083081,
       "cursor_initialized": true,
       "ata_cursors": {
         "YteDq28BDBobo4hAqVE3gtkSZ5EHSrULPD6zCWCvcEo": {
@@ -726,7 +726,7 @@
         }
       },
       "ata_capped": true,
-      "ata_total": 324,
+      "ata_total": 336,
       "history_gap": false,
       "skipped_unparsed": 0,
       "unparsed_attempts": {
@@ -735,15 +735,15 @@
       "transfers_ignored": 8,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T23:29:03.719Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "7zs3Cda5C8XWadmFKKfuPyXpo78F5AFY6RXQ3Ec5p9k7": {
       "role": "solana",
       "handle": "awtorkowski7",
       "rank": 11,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "5fYKWwQWYvR51TUkpn1zHU6wvViPDUFGjvXhs4xWkXY81qvuvRrF13xFNRzPqLGqa8Aby2WcdTVUbkouirE1ew4Q",
       "cursor_slot": 466609776,
       "cursor_initialized": true,
@@ -807,9 +807,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T23:29:03.719Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "8JTUiqPd1BQFhqsjrDxoWn38GnPqzGHiUoaJMJ4Lu5L3": {
       "role": "solana",
@@ -849,9 +849,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "dnny28GogWLvk9w2aBEAYkjHguc4P7rr9noiv5WjKDN": {
       "role": "solana",
@@ -886,9 +886,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-09T18:50:43.040Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "DVFYHVKFYLxws4bV97va6EceVRrKjddHSWYq3is4ad49": {
       "role": "solana",
@@ -958,9 +958,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-12-04T09:43:35.328Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa": {
       "role": "solana",
@@ -1040,17 +1040,17 @@
       "transfers_ignored": 9,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-11T22:02:22.590Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "rpc_429"
     },
     "DAejzMs5cUeCCENNvapy9KWFwzwegh7LvcgNkZ6hnf1y": {
       "role": "solana",
       "handle": "fmpumpguy",
       "rank": 16,
-      "coverage": "error_cursor_kept",
-      "cursor": "2hNnpnJUuyxnAkroVumHuvzRSZMo7JSWVya6wod1Acdvs9AUTqnbpTT8mdTtTy64w7mgPby35pBtitjdxikFRoBC",
-      "cursor_slot": 479555139,
+      "coverage": "partial",
+      "cursor": "2MC2RuPGDAyRhtLenoMCHKpmnnUbkfmNKtDBZKy9KMh3fpfSPemJY5EgZ9aPDgM9wCUkmmEsDeeemmBrtiFTdnXn",
+      "cursor_slot": 480101871,
       "cursor_initialized": true,
       "ata_cursors": {
         "CdWEEFXjAaaRp4Td9px9oaL3pimuYZstDaz13VYGznW": {
@@ -1105,16 +1105,16 @@
         }
       },
       "ata_capped": true,
-      "ata_total": 692,
+      "ata_total": 693,
       "history_gap": false,
       "skipped_unparsed": 0,
       "unparsed_attempts": {},
       "transfers_ignored": 13,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T23:29:03.719Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "EK1S8aEpTVdZkdbrrNbpuWve1G3t8GzKP5k4R5eNgiVV": {
       "role": "solana",
@@ -1179,9 +1179,9 @@
       "transfers_ignored": 8,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-12-09T23:29:03.719Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA": {
       "role": "solana",
@@ -1241,9 +1241,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-19T03:31:58.268Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "AXN4A7HNzncqzD9KGSbiSzE58vqvQmQxn8jhfYCKx9ai": {
       "role": "solana",
@@ -1323,9 +1323,9 @@
       "transfers_ignored": 2,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-12-09T07:42:23.962Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "rpc_429"
     },
     "EQzKEoRW2QEt2Y98jrpioq6DojKSg54EimMYy958otsR": {
       "role": "solana",
@@ -1385,9 +1385,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "CzxduG9P5xVdWNsJxzjhCUsnv1N3nvZjwwNpVBneu8jb": {
       "role": "solana",
@@ -1422,9 +1422,9 @@
       "transfers_ignored": 5,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-10T17:53:42.246Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "45U3eoWcLdukz35EyNqQkV4po8oCuivpbebG7ktfk1fn": {
       "role": "solana",
@@ -1509,15 +1509,15 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-12-09T07:42:23.962Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "rpc_429"
     },
     "9WRtahaNqUYcYh1Ujx5DRnRcrrN8a9o77R6thAxyc41d": {
       "role": "solana",
       "handle": "22222222",
       "rank": 23,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "25Xk2ivRSp3KLsPRes63SEPASPYabBundk63S7EujwmaUwvdpBooC9B7uggQZop73bkoTPtr6CLk91TT8HKR5MBH",
       "cursor_slot": 466596718,
       "cursor_initialized": true,
@@ -1618,15 +1618,15 @@
       "transfers_ignored": 82,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T07:42:23.962Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "HLLmfX1M39GuG5dZf4QEPknFZKtV1cWEwXR55PoyHPir": {
       "role": "solana",
       "handle": "wizardofsoho",
       "rank": 24,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "5k6SfGpuENgbARtjWtg6rwKxjfKqGHwwFjkJmpd7tcweHJcmdYyrPhBozwT14BEhgA3GHkAKkti8Z9DqnNWrzJDQ",
       "cursor_slot": 466632462,
       "cursor_initialized": true,
@@ -1685,9 +1685,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T07:42:23.962Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "7iEZe18xKy8Ei1wvsTcgohrG5MTaGNUBnmpTtze53zQH": {
       "role": "solana",
@@ -1767,9 +1767,9 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "9ctwVRWsqS9ZtaVJ8Ttb55bVRJh2vFagAooHSgnJn7W2": {
       "role": "solana",
@@ -1829,15 +1829,15 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1"
     },
     "F5MYbjEATQFD6rxwdS2zXzEHBGuUhSGvJkUhLFAcr4hv": {
       "role": "solana",
       "handle": "OmakaseOnly",
       "rank": 27,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "4VVjHpZ1956j2S7bGiyqYpyKjnRomuM16nUtcJCyhy3p1MmQrSboGZjaXvszFyf5sAGxuq6q6qgzq1hHRFxRyFJT",
       "cursor_slot": 466633404,
       "cursor_initialized": true,
@@ -1889,22 +1889,22 @@
         }
       },
       "ata_capped": true,
-      "ata_total": 325,
+      "ata_total": 327,
       "history_gap": true,
       "skipped_unparsed": 0,
       "unparsed_attempts": {},
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-08T10:57:58.359Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "Cqu5uKfKh6mSfqasYKGDYghGc7J54FAp9WCus9QnQSsR": {
       "role": "solana",
       "handle": "seralberttrades",
       "rank": 28,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "r4BYHeFi3Rr75SyXEw9Y9GC5E7dKfHdu1Tw8KkkLb2XjC7GH7DnfegqYCZr5EP36DfmAZkpJmxtadjN6ZRu8KRz",
       "cursor_slot": 466635270,
       "cursor_initialized": true,
@@ -1951,22 +1951,22 @@
         }
       },
       "ata_capped": true,
-      "ata_total": 348,
+      "ata_total": 350,
       "history_gap": true,
       "skipped_unparsed": 0,
       "unparsed_attempts": {},
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T07:42:23.962Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     },
     "HBu2sMsPifjqNVtxpF1PvmkuMoDHtuZqdEUj4Fc2Ey5K": {
       "role": "solana",
       "handle": "sats69",
       "rank": 30,
-      "coverage": "error_cursor_kept",
+      "coverage": "partial",
       "cursor": "37oMRCgN7qbCwyRjTBY4tZFWq14hoTupGcEAbmekP97U61sq4QiYK8S5B5kXfaMRGA1ZJG9Eq3UsBRLv2tk4RKR8",
       "cursor_slot": null,
       "cursor_initialized": true,
@@ -2035,11 +2035,11 @@
       "transfers_ignored": 0,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-10T14:31:25.522Z",
-      "last_success_at": "2026-12-09T07:42:23.962Z",
-      "last_error": "The operation was aborted due to timeout"
+      "last_attempt_at": "2026-12-11T07:38:32.206Z",
+      "last_success_at": "2026-12-11T07:38:32.206Z",
+      "last_error": null
     }
   },
   "pool_error": null,
-  "rpc_requests": 99
+  "rpc_requests": 374
 }
