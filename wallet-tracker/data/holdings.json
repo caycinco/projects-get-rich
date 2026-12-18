@@ -23796,7 +23796,7 @@
   "latest": {
     "D7RsPj1Hq8Xp619ZqCFQTCxNhQXas5N3KJSoEPkgUo3x": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -23806,7 +23806,7 @@
     },
     "BAK2K3F9PhcvHHzhyevMqLbCBKcZyiG4JvY4aq3NwHwy": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -23857,7 +23857,7 @@
     },
     "6zMVSeukMUMKu5tDsECh4QMqrCRZqTbTvuawztFfwNti": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -25492,7 +25492,7 @@
     },
     "EUEvVyv5iuvTKvdCNKwkQS9yVGuHwy1NgRPqo8rkFkza": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -25783,7 +25783,7 @@
     },
     "5342xcbcC2ADhsRkqVTg952MVmNkKCAhKFQ7ACYfEXFZ": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -25842,7 +25842,7 @@
     },
     "AH75Bn6QHSt5K2Ad4p1otns3JTwpSJWZTwiwKWNhmnKx": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -27265,14 +27265,6 @@
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
-          "ata": "AfmGhDyrYPyZwaMDHPBjybAwH6QEbLezjpkXKcwNyKwp",
-          "mint": "F5bqmkiUibXzcdCnH9Ee8oAwQiLxkopZ6XDjpxtihmFS",
-          "amount_raw": "1000000000",
-          "decimals": 6,
-          "ui_amount": "1000",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
           "ata": "AyodghK2ue5PURpuyeZoX4cNHqmkR2ZWYAtqSM7r4Xb3",
           "mint": "8n7mSQ8KUqP17AQii1bmWR1wdRhtKe5fDW7yiuLqpump",
           "amount_raw": "20000000",
@@ -27517,7 +27509,7 @@
     },
     "95ddWCEqs7bX1vAPFXgAxNKmYkCvpQFiurCk4KWg2AST": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -27614,9 +27606,9 @@
         {
           "ata": "44BWVwY9Hbvm3V6EZznD473ufrqxcKpmQnYXekwViu31",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "423720002",
+          "amount_raw": "403720002",
           "decimals": 6,
-          "ui_amount": "423.720002",
+          "ui_amount": "403.720002",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -27766,9 +27758,9 @@
         {
           "ata": "AhQpSUWGUwEpyYueQDBewYWnF45srebu9odaLJQJopKY",
           "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
-          "amount_raw": "26911107326335",
+          "amount_raw": "26927634545176",
           "decimals": 6,
-          "ui_amount": "26911107.326335",
+          "ui_amount": "26927634.545176",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -28600,7 +28592,7 @@
     },
     "Fvkc2thk1YcAASdR2gi8uf9n67JW9Dqqr9iRd99MDhoB": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -29057,9 +29049,9 @@
         {
           "ata": "EN6vyUZ1fsQP2fA7VU2xbNBka9VzibWBujaczjPKbZBm",
           "mint": "81fxrJK3Ksw6SJosgUDmgfSrnE8T7AFR2bGkPMXYgnEK",
-          "amount_raw": "448307707704",
+          "amount_raw": "449518863043",
           "decimals": 6,
-          "ui_amount": "448307.707704",
+          "ui_amount": "449518.863043",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -29121,9 +29113,9 @@
         {
           "ata": "GAX5dQaYWRJYNLXuuA4qov7pVCLhAyE8hKPpsLy1kMDv",
           "mint": "Cv3uYoAfSfPVYnNXY4iSw1KzuDVdPFFXLAPxkqAAo7jE",
-          "amount_raw": "414114999852",
+          "amount_raw": "415531188958",
           "decimals": 6,
-          "ui_amount": "414114.999852",
+          "ui_amount": "415531.188958",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -29521,9 +29513,9 @@
         {
           "ata": "3yeb5x6TQyMjxZTysbKE8i4rUUWrvn2EVUHR2kAydTC6",
           "mint": "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc",
-          "amount_raw": "439362",
+          "amount_raw": "444974",
           "decimals": 6,
-          "ui_amount": "0.439362",
+          "ui_amount": "0.444974",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -30763,7 +30755,7 @@
     },
     "BaBvWTHsV29nkFXdnDdDCRATnGnp2qitge1ZkaSLeeoh": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -30814,7 +30806,7 @@
     },
     "Dx2HdT2RWCXqPGdH964JhzrSGdGMRQVY7n2jEYZt9njF": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -33085,14 +33077,6 @@
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
-          "ata": "84jvyAiqGBMif9tju7RbUZAZehDN5RUo16EjPrN96tCe",
-          "mint": "F5bqmkiUibXzcdCnH9Ee8oAwQiLxkopZ6XDjpxtihmFS",
-          "amount_raw": "1000000000",
-          "decimals": 6,
-          "ui_amount": "1000",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
           "ata": "8WmepsieVype64fu8SUSjLSDSBdrxFanz9AuXc7eKLPx",
           "mint": "HVfi7UgahU4aGQMZ3BFN5t2WnwVyFWYoSpAkV37Wpump",
           "amount_raw": "26210000000",
@@ -33553,7 +33537,7 @@
     },
     "7zs3Cda5C8XWadmFKKfuPyXpo78F5AFY6RXQ3Ec5p9k7": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -33732,7 +33716,7 @@
     },
     "8JTUiqPd1BQFhqsjrDxoWn38GnPqzGHiUoaJMJ4Lu5L3": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -33831,7 +33815,7 @@
     },
     "dnny28GogWLvk9w2aBEAYkjHguc4P7rr9noiv5WjKDN": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -33858,7 +33842,7 @@
     },
     "DVFYHVKFYLxws4bV97va6EceVRrKjddHSWYq3is4ad49": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -35219,9 +35203,9 @@
         {
           "ata": "Ho29w6hLtc4RQR1xUzehxbXwnMKQtUcEwTBupFMiMoNW",
           "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-          "amount_raw": "8066",
+          "amount_raw": "10020",
           "decimals": 8,
-          "ui_amount": "0.00008066",
+          "ui_amount": "0.0001002",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -35405,7 +35389,7 @@
     },
     "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -35544,7 +35528,7 @@
     },
     "DAejzMs5cUeCCENNvapy9KWFwzwegh7LvcgNkZ6hnf1y": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -35961,9 +35945,9 @@
         {
           "ata": "3wv4RJnmc4vcK5HeW4QCQV9KP5fsMQqZL4rDbSYrvFcE",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "68443266",
+          "amount_raw": "80561248",
           "decimals": 6,
-          "ui_amount": "68.443266",
+          "ui_amount": "80.561248",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -37516,6 +37500,14 @@
           "amount_raw": "3936805473981",
           "decimals": 6,
           "ui_amount": "3936805.473981",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "ata": "Eg6fmGRwNHKHSL2CbSQCkjUrVX3wERoNcPtQvtcRa9Dn",
+          "mint": "5QBBsogZswSySqSA4qyWfn495sAyouEttjFxKcLfJwdK",
+          "amount_raw": "3311192724013",
+          "decimals": 6,
+          "ui_amount": "3311192.724013",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -41179,7 +41171,7 @@
     },
     "EK1S8aEpTVdZkdbrrNbpuWve1G3t8GzKP5k4R5eNgiVV": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -41324,9 +41316,9 @@
         {
           "ata": "FfNp2pJrb74UNXuFyroMdWuCmTvvxfXdQpdj5Wjr1eqy",
           "mint": "pumpCmXqMfrsAkQ5r49WcJnRayYRqmXz6ae8H7H9Dfn",
-          "amount_raw": "8488219580",
+          "amount_raw": "8545549440",
           "decimals": 6,
-          "ui_amount": "8488.21958",
+          "ui_amount": "8545.54944",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -41350,7 +41342,7 @@
     },
     "CiDemZqZiVY4fx8Vhq8PB4YUyq6QSet7zqB1x3UNiPZA": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -41545,7 +41537,7 @@
     },
     "AXN4A7HNzncqzD9KGSbiSzE58vqvQmQxn8jhfYCKx9ai": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -41738,9 +41730,9 @@
         {
           "ata": "bFvYHazR54QaP5gfWKyJznYVkTZ7u5MJ36yBy6GbwKF",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "108014344",
+          "amount_raw": "129530553",
           "decimals": 6,
-          "ui_amount": "108.014344",
+          "ui_amount": "129.530553",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -44528,6 +44520,14 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
+          "ata": "BmxfDMTPqrVUQcxjoj8ysFAXsA4xzRv2A75yw4ygZ8Co",
+          "mint": "EGR4Sqcj2himkHEb1TMarPyxBdna7yoAH7A1HAwKqr1v",
+          "amount_raw": "2601647436491",
+          "decimals": 6,
+          "ui_amount": "2601647.436491",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
           "ata": "BoHdGzt62NXX9vToUUVwJzkPoKCKcqnUtQXHvUYHMq5G",
           "mint": "GL2EP6zA8QeF36PBFmyXYzjZKuqpCGqv2f72ygdam3T6",
           "amount_raw": "7548255577642",
@@ -46516,7 +46516,7 @@
     },
     "EQzKEoRW2QEt2Y98jrpioq6DojKSg54EimMYy958otsR": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -46651,14 +46651,6 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
-          "ata": "28kUTVMAnpoQSEpEH9g5TCiZs14aDCwCrJkGJFrQXa3x",
-          "mint": "F5bqmkiUibXzcdCnH9Ee8oAwQiLxkopZ6XDjpxtihmFS",
-          "amount_raw": "1000000000",
-          "decimals": 6,
-          "ui_amount": "1000",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
           "ata": "29R9qPifXqLF1oQAfkPtLzHZn2ytYnpyzH8XJHQNLM3Y",
           "mint": "6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu",
           "amount_raw": "38121270668",
@@ -46791,7 +46783,7 @@
     },
     "CzxduG9P5xVdWNsJxzjhCUsnv1N3nvZjwwNpVBneu8jb": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -46818,7 +46810,7 @@
     },
     "45U3eoWcLdukz35EyNqQkV4po8oCuivpbebG7ktfk1fn": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -46877,7 +46869,7 @@
     },
     "9WRtahaNqUYcYh1Ujx5DRnRcrrN8a9o77R6thAxyc41d": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -46902,9 +46894,9 @@
         {
           "ata": "EnLjjEqk7xLkCFeLyAcjvEpWuQmkjYov8PffupA58gBC",
           "mint": "H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS",
-          "amount_raw": "27247900107829389",
+          "amount_raw": "27252706924780551",
           "decimals": 9,
-          "ui_amount": "27247900.107829389",
+          "ui_amount": "27252706.924780551",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -46968,7 +46960,7 @@
     },
     "HLLmfX1M39GuG5dZf4QEPknFZKtV1cWEwXR55PoyHPir": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -47220,14 +47212,6 @@
           "amount_raw": "94216211",
           "decimals": 6,
           "ui_amount": "94.216211",
-          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
-        },
-        {
-          "ata": "EdYArNZD8aHN4tS34hU1WpgzyvfR13vJZhxSkWdLFkHQ",
-          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "5355328",
-          "decimals": 6,
-          "ui_amount": "5.355328",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -47707,7 +47691,7 @@
     },
     "7iEZe18xKy8Ei1wvsTcgohrG5MTaGNUBnmpTtze53zQH": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -47724,9 +47708,9 @@
         {
           "ata": "5tipysPscz8irDnpoZixMqTjcdqtbkti85wP489oHgs",
           "mint": "218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS",
-          "amount_raw": "11252273689277932",
+          "amount_raw": "13026438562526583",
           "decimals": 9,
-          "ui_amount": "11252273.689277932",
+          "ui_amount": "13026438.562526583",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -47884,9 +47868,9 @@
         {
           "ata": "F2XGECFwTHx8VgeUdBFVxcWiUJbwtncmddNSZwCcTskj",
           "mint": "KesKdSJwLbjAymSy1u6gdGkSimbjktdjFjJ7B3bPBVw",
-          "amount_raw": "10132388970486",
+          "amount_raw": "10356602333325",
           "decimals": 6,
-          "ui_amount": "10132388.970486",
+          "ui_amount": "10356602.333325",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -47916,9 +47900,9 @@
         {
           "ata": "GEnEw3XBDoiXamM7gPH4SULWh1Bcz6hgkpXRVc3nNdWB",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "78600",
+          "amount_raw": "30083809",
           "decimals": 6,
-          "ui_amount": "0.0786",
+          "ui_amount": "30.083809",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -47964,9 +47948,9 @@
         {
           "ata": "J3XyqU2xDgDVEguSwNvLtckvwBR5tx19pS8h2a8NnJAP",
           "mint": "H8WTvo3ZXSYHJAcYqzCforbG8coR1FDAX2kHFfqHBAGS",
-          "amount_raw": "29039425019225840",
+          "amount_raw": "29044547880065833",
           "decimals": 9,
-          "ui_amount": "29039425.01922584",
+          "ui_amount": "29044547.880065833",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -47980,9 +47964,9 @@
         {
           "ata": "o6Kbk29UdMrwAAkGsZQj3cyejxhScPw7TJuJph3GPy8",
           "mint": "FiNJUBiyTe6RH93rV582zQgRr4QQASVk9KssDq2wETCH",
-          "amount_raw": "16911330483678",
+          "amount_raw": "12683497862759",
           "decimals": 6,
-          "ui_amount": "16911330.483678",
+          "ui_amount": "12683497.862759",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -48004,9 +47988,9 @@
         {
           "ata": "3NQaXEL7iDKkzgWEXKygtWpm8gqfiwj5D6bgxZkL3xS8",
           "mint": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
-          "amount_raw": "15662214629838",
+          "amount_raw": "14738801509881",
           "decimals": 6,
-          "ui_amount": "15662214.629838",
+          "ui_amount": "14738801.509881",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -48090,27 +48074,11 @@
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
-          "ata": "9UWYLE8TwJnKwirkfYzXeiJCncJ6kxoBoeaJWwTh1wXY",
-          "mint": "C9BWH3CEXskjJvXxdZ269yqT8RP6Q4GZe1k1sKZjpump",
-          "amount_raw": "11073073670007",
-          "decimals": 6,
-          "ui_amount": "11073073.670007",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
           "ata": "9WLVRTYn3V3ciTE9RZ66Q76HErA2iGQYuu1ZqomQz4HX",
           "mint": "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh",
-          "amount_raw": "562674",
+          "amount_raw": "1415536",
           "decimals": 8,
-          "ui_amount": "0.0056426",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
-          "ata": "9Y6UmB1e51Gf9LtYwX25dJVHyiqaqi8Xg57G1xs9QPtG",
-          "mint": "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk",
-          "amount_raw": "7254",
-          "decimals": 6,
-          "ui_amount": "0.007288",
+          "ui_amount": "0.01419527",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -48143,14 +48111,6 @@
           "amount_raw": "249395",
           "decimals": 8,
           "ui_amount": "0.00250256",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
-          "ata": "AwVWCXg8cU9vhHp3ym7VNQr8rMcMcP7GWtyD8M31ohGB",
-          "mint": "3aQoegES2svx52AP5kyYtYh6HHovmLx7EVAqsWVifPvU",
-          "amount_raw": "10984048183809",
-          "decimals": 6,
-          "ui_amount": "10984048.183809",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -48244,9 +48204,9 @@
         {
           "ata": "HXDtCTQwjLrtMhYe9eHQNyyb7ibbujf67GdVUZxZxQSm",
           "mint": "5CBCBepXM8na9C1E6UMHfbjm1djhTAUBNqkcgP5KT9J",
-          "amount_raw": "12597723409052",
+          "amount_raw": "5446214712106",
           "decimals": 6,
-          "ui_amount": "12597723.409052",
+          "ui_amount": "5446214.712106",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         }
       ],
@@ -48254,7 +48214,7 @@
     },
     "9ctwVRWsqS9ZtaVJ8Ttb55bVRJh2vFagAooHSgnJn7W2": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -48375,17 +48335,17 @@
         {
           "ata": "7C7iEHw7jKrkwwq5gsH8Mj54x8MtvN78JvrS58idc3j1",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "3748996188",
+          "amount_raw": "3754787617",
           "decimals": 6,
-          "ui_amount": "3748.996188",
+          "ui_amount": "3754.787617",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
           "ata": "7zqEx1ef18Cs2xAGzTvcPCrEC4RaDBEktDymN7zBabLX",
           "mint": "GFRPHgMVJVFWbGjsfibwh4bo2Mi4FCXV95mWoy5NSzRc",
-          "amount_raw": "319489552830296",
+          "amount_raw": "320672419217675",
           "decimals": 6,
-          "ui_amount": "319489552.830296",
+          "ui_amount": "320672419.217675",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -48626,14 +48586,6 @@
           "amount_raw": "2396159381",
           "decimals": 6,
           "ui_amount": "2396.159381",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
-          "ata": "2sWVy92LsU6EabYUH9cws4kmLhA9wL4h1ndWzSUpkHAT",
-          "mint": "F5bqmkiUibXzcdCnH9Ee8oAwQiLxkopZ6XDjpxtihmFS",
-          "amount_raw": "1000000000",
-          "decimals": 6,
-          "ui_amount": "1000",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -49025,7 +48977,7 @@
     },
     "F5MYbjEATQFD6rxwdS2zXzEHBGuUhSGvJkUhLFAcr4hv": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -49213,6 +49165,14 @@
           "amount_raw": "3744183374516",
           "decimals": 6,
           "ui_amount": "3744183.374516",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "ata": "kppkg3iZ9ygaC5TdYDTpyh5igfdH8S9jsPC4eutXntQ",
+          "mint": "CuzoN94kGeenknSJc2pdc9RDT4E96S4Z188XuYidKNx3",
+          "amount_raw": "4034644169680",
+          "decimals": 6,
+          "ui_amount": "4034644.16968",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -50616,6 +50576,14 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
+          "ata": "AEJ3uSTg8YsZSPisdvaxisg6eV23YcJu1Apy2ScskJTv",
+          "mint": "EGR4Sqcj2himkHEb1TMarPyxBdna7yoAH7A1HAwKqr1v",
+          "amount_raw": "4429949280446",
+          "decimals": 6,
+          "ui_amount": "4429949.280446",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
           "ata": "AVK8Fo4bnQQDSm4Qq7gpQKo3QrK65tFgyzc8qKJwBsW7",
           "mint": "FpfaQj45zE68KXGbRnXFwJMhR8sihDuYwzaRxPcXCVrS",
           "amount_raw": "6530409888292",
@@ -51496,6 +51464,14 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
+          "ata": "Eth1qt2HtpGXYHYd9nNnpVUiqCVKFTdbg3pfFkT3j73Q",
+          "mint": "2xXxeQC6DE5g1wmZ4egGcWn9DunU5rNVzbnA2efevWVs",
+          "amount_raw": "4349687919084",
+          "decimals": 6,
+          "ui_amount": "4349687.919084",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
           "ata": "EtmJ1txXqWKPYDRwMyExnu28jw1q65s4xWqXHSHEBJAc",
           "mint": "GQM7Z2jgLoA4Xq5PiCRAn387JCAXA15rSNqepvVgz2sM",
           "amount_raw": "6126920050647",
@@ -51784,6 +51760,14 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
+          "ata": "GG91Sa7HoB1g96u8Xu8Nk4bZot8xKyHfwuMUYUzHqax1",
+          "mint": "5QBBsogZswSySqSA4qyWfn495sAyouEttjFxKcLfJwdK",
+          "amount_raw": "4239663324860",
+          "decimals": 6,
+          "ui_amount": "4239663.32486",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
           "ata": "GGdAuZuPDfokbq2WjUp8xH6beCmXNxg4k2X69j3skKQD",
           "mint": "5mUG4oNppCzPTmsbkSnqqSW13rpECpinJzpUUqbqqpAx",
           "amount_raw": "5626354858389",
@@ -52040,6 +52024,14 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
+          "ata": "HkCovf6FZ1kdsCZygPAevjkqScFjJcTwajP36K7yjcSW",
+          "mint": "HaHgJfLmbW89gCzG7n2Z4xg4tE17FJsEVxkK4HnYQ3B5",
+          "amount_raw": "4843087698105",
+          "decimals": 6,
+          "ui_amount": "4843087.698105",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
           "ata": "HmUkeCXzanLJ2w7pNxqdr8t6rzcbdZCrneE77ysSu9H3",
           "mint": "3hib5jf5NdWcKBMqxnMcdgchikuXb652c8U4q6PLxi19",
           "amount_raw": "4192488543128",
@@ -52090,9 +52082,9 @@
         {
           "ata": "Hv5iMZ849VbEAmrgDo2eY3WaSXFsp2UkxMsyJAr4Efzx",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "2000006745",
+          "amount_raw": "1005022992",
           "decimals": 6,
-          "ui_amount": "2000.006745",
+          "ui_amount": "1005.022992",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -52204,7 +52196,7 @@
     },
     "Cqu5uKfKh6mSfqasYKGDYghGc7J54FAp9WCus9QnQSsR": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
@@ -52923,11 +52915,27 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
+          "ata": "5cVwmXzfvhQ8734xrWp7rSYS7C9UcWf12LXa5D1TJjV9",
+          "mint": "2xXxeQC6DE5g1wmZ4egGcWn9DunU5rNVzbnA2efevWVs",
+          "amount_raw": "3626482436129",
+          "decimals": 6,
+          "ui_amount": "3626482.436129",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
           "ata": "5dzzypEWg1YPiTNKb9uMEifU2gFxS7XtLaTTLcpwrRaY",
           "mint": "7qDudYeDcD41w6mG7NT1YEDeY35JWzvin4JSHNkrA9zV",
           "amount_raw": "3457785303439",
           "decimals": 6,
           "ui_amount": "3457785.303439",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "ata": "5gGN33HLopi7xSGSMnvGBQs7fjLCZeMrJ9UqatSR6Ptx",
+          "mint": "CuzoN94kGeenknSJc2pdc9RDT4E96S4Z188XuYidKNx3",
+          "amount_raw": "3793714576474",
+          "decimals": 6,
+          "ui_amount": "3793714.576474",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -55087,12 +55095,20 @@
     },
     "HBu2sMsPifjqNVtxpF1PvmkuMoDHtuZqdEUj4Fc2Ey5K": {
       "status": "ok",
-      "at": "2026-12-18T06:39:50.930Z",
+      "at": "2026-12-18T13:56:04.871Z",
       "programs": {
         "token": "ok",
         "token2022": "ok"
       },
       "accounts": [
+        {
+          "ata": "3Wr39pVu1sKuj3FGPzZFwnFMtxc4zEQ7UiQKjANTm3Gm",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount_raw": "14538315",
+          "decimals": 6,
+          "ui_amount": "14.538315",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
         {
           "ata": "6HoaBQ4b5LsxwFXMZKWk2sDyy75zDExxUqLWBFngvT2Q",
           "mint": "nPD9vif19C2oY1jhHRrAJSSpMu9tJQtibfxoZ4qcxph",
