@@ -1,7 +1,7 @@
 {
   "schema": "fomo-wallet-tracker/1",
   "demo": false,
-  "generated_at": "2026-12-23T17:22:45.830Z",
+  "generated_at": "2026-12-23T23:00:15.190Z",
   "timestamps": "UTC",
   "display_timezone": "Europe/London",
   "cadence": {
@@ -23,12 +23,12 @@
     "observed_counts_are_complete": false,
     "counts_known": true,
     "stale": false,
-    "last_attempt_at": "2026-12-23T17:22:45.830Z",
-    "last_success_at": "2026-12-23T17:22:45.830Z",
-    "last_error": "The operation was aborted due to timeout",
+    "last_attempt_at": "2026-12-23T23:00:15.190Z",
+    "last_success_at": "2026-12-23T23:00:15.190Z",
+    "last_error": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
     "wallets_targeted": 29,
     "wallets_ok": 29,
-    "wallets_failed": 28,
+    "wallets_failed": 25,
     "history_gaps": 14,
     "skipped_unparsed": 0,
     "ata_capped": 21,
@@ -896,7 +896,7 @@
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-30T11:40:21.559Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": false
@@ -911,8 +911,8 @@
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_success_at": "2026-12-23T17:22:45.830Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_success_at": "2026-12-23T23:00:15.190Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": false
@@ -923,12 +923,12 @@
       "stale_sample": false,
       "solana": "6zMVSeukMUMKu5tDsECh4QMqrCRZqTbTvuawztFfwNti",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": true
@@ -938,13 +938,13 @@
       "handle": "TheMilesBron",
       "stale_sample": true,
       "solana": "EUEvVyv5iuvTKvdCNKwkQS9yVGuHwy1NgRPqo8rkFkza",
-      "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "status": "partial",
+      "reason": null,
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_success_at": "2026-12-23T10:09:18.216Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_success_at": "2026-12-23T23:00:15.190Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 13,
       "ata_capped": true
@@ -955,12 +955,12 @@
       "stale_sample": false,
       "solana": "5342xcbcC2ADhsRkqVTg952MVmNkKCAhKFQ7ACYfEXFZ",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-12-05T10:46:35.742Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 5,
       "ata_capped": false
@@ -971,12 +971,12 @@
       "stale_sample": false,
       "solana": "AH75Bn6QHSt5K2Ad4p1otns3JTwpSJWZTwiwKWNhmnKx",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": true
@@ -987,12 +987,12 @@
       "stale_sample": false,
       "solana": "95ddWCEqs7bX1vAPFXgAxNKmYkCvpQFiurCk4KWg2AST",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": true,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-16T11:26:32.408Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": true
@@ -1003,12 +1003,12 @@
       "stale_sample": false,
       "solana": "Fvkc2thk1YcAASdR2gi8uf9n67JW9Dqqr9iRd99MDhoB",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": true
@@ -1019,12 +1019,12 @@
       "stale_sample": false,
       "solana": "BaBvWTHsV29nkFXdnDdDCRATnGnp2qitge1ZkaSLeeoh",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": false
@@ -1035,12 +1035,12 @@
       "stale_sample": false,
       "solana": "Dx2HdT2RWCXqPGdH964JhzrSGdGMRQVY7n2jEYZt9njF",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": true,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-12-18T22:50:48.273Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 9,
       "ata_capped": true
@@ -1050,13 +1050,13 @@
       "handle": "awtorkowski7",
       "stale_sample": false,
       "solana": "7zs3Cda5C8XWadmFKKfuPyXpo78F5AFY6RXQ3Ec5p9k7",
-      "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "status": "partial",
+      "reason": null,
       "history_gap": true,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_success_at": "2026-12-23T10:09:18.216Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_success_at": "2026-12-23T23:00:15.190Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": true
@@ -1067,12 +1067,12 @@
       "stale_sample": false,
       "solana": "8JTUiqPd1BQFhqsjrDxoWn38GnPqzGHiUoaJMJ4Lu5L3",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-07T20:03:40.903Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": false
@@ -1083,12 +1083,12 @@
       "stale_sample": false,
       "solana": "dnny28GogWLvk9w2aBEAYkjHguc4P7rr9noiv5WjKDN",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-09T18:50:43.040Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": false
@@ -1098,13 +1098,13 @@
       "handle": "Altcoinist",
       "stale_sample": false,
       "solana": "DVFYHVKFYLxws4bV97va6EceVRrKjddHSWYq3is4ad49",
-      "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "status": "partial",
+      "reason": null,
       "history_gap": true,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
-      "last_success_at": "2026-12-23T10:09:18.216Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_success_at": "2026-12-23T23:00:15.190Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 0,
       "ata_capped": true
@@ -1115,12 +1115,12 @@
       "stale_sample": false,
       "solana": "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": true,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-11-11T22:02:22.590Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 9,
       "ata_capped": true
@@ -1131,12 +1131,12 @@
       "stale_sample": false,
       "solana": "DAejzMs5cUeCCENNvapy9KWFwzwegh7LvcgNkZ6hnf1y",
       "status": "error_cursor_kept",
-      "reason": "The operation was aborted due to timeout",
+      "reason": "Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1",
       "history_gap": false,
       "token_accounts_status": "ok",
       "baseline_at": "2026-11-07T20:03:40.903Z",
       "last_success_at": "2026-12-14T10:47:01.366Z",
-      "last_attempt_at": "2026-12-23T17:22:45.830Z",
+      "last_attempt_at": "2026-12-23T23:00:15.190Z",
       "cursor_set": true,
       "transfers_ignored": 14,
       "ata_capped": true
@@ -25190,20 +25190,29 @@
       "wallet": "D7RsPj1Hq8Xp619ZqCFQTCxNhQXas5N3KJSoEPkgUo3x",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
         "token2022": "ok"
       },
-      "accounts": [],
-      "account_count": 0
+      "accounts": [
+        {
+          "ata": "qKqpozxAFhqqdjKdVx4oTYLL21ZWjjDyY5LJQ6cWJn5",
+          "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+          "amount_raw": "7271349",
+          "decimals": 6,
+          "ui_amount": "7.271349",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "account_count": 1
     },
     {
       "wallet": "BAK2K3F9PhcvHHzhyevMqLbCBKcZyiG4JvY4aq3NwHwy",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -25257,7 +25266,7 @@
       "wallet": "6zMVSeukMUMKu5tDsECh4QMqrCRZqTbTvuawztFfwNti",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -26903,7 +26912,7 @@
       "wallet": "EUEvVyv5iuvTKvdCNKwkQS9yVGuHwy1NgRPqo8rkFkza",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -27197,7 +27206,7 @@
       "wallet": "5342xcbcC2ADhsRkqVTg952MVmNkKCAhKFQ7ACYfEXFZ",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -27259,7 +27268,7 @@
       "wallet": "AH75Bn6QHSt5K2Ad4p1otns3JTwpSJWZTwiwKWNhmnKx",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -27739,14 +27748,6 @@
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
-          "ata": "85RbrQkMgvobLwJmfGUu32cTHbAZfK4mwRPKowZUKcTQ",
-          "mint": "5gymrRtVN4CahjNfbboaNmf2yy22p45eEbivWa3zyNU8",
-          "amount_raw": "35945333691980",
-          "decimals": 6,
-          "ui_amount": "35945333.69198",
-          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
-        },
-        {
           "ata": "8BiiFx46tmsgpgXDNgtBMhQ5oxMukqfTFyGp4gDWNEm5",
           "mint": "EGoCap5afy8U7PNSVTPvEhnBwzGTsWySrQRHPiMdunzN",
           "amount_raw": "8864169594874",
@@ -27784,14 +27785,6 @@
           "amount_raw": "279788490629744",
           "decimals": 8,
           "ui_amount": "2797884.90629744",
-          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
-        },
-        {
-          "ata": "8igth2KRsAdnuawZgxGbQiHezq7XqgXarHGgTbi5ckzk",
-          "mint": "CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE",
-          "amount_raw": "37043405660488",
-          "decimals": 6,
-          "ui_amount": "37043405.660488",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -28008,6 +28001,14 @@
           "amount_raw": "256126013",
           "decimals": 6,
           "ui_amount": "256.126013",
+          "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "ata": "BqZD3Cjkc295qircUNTim6RJ8bKw3jfuHd1MPjz5mAw9",
+          "mint": "DkikF26YpWMmKjqi6DM4XpxMZZbgjoMKGzU1bUMQoz9T",
+          "amount_raw": "36241367200643",
+          "decimals": 6,
+          "ui_amount": "36241367.200643",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -28341,9 +28342,9 @@
         {
           "ata": "GmC3hWCSoVF2g9rrpHhQRDinw2SGdfvT61sNJqBKNPzY",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "37442306907",
+          "amount_raw": "27019274638",
           "decimals": 6,
-          "ui_amount": "37442.306907",
+          "ui_amount": "27019.274638",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -28539,6 +28540,14 @@
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
+          "ata": "4HbWoqr6ts6Fm9LJtBzaU9wFtSuBbVvLMuRzULcMkyES",
+          "mint": "2Uwte4c9ZnRACas6Miq6bR8zx8n8Psgu11Vn5htHpump",
+          "amount_raw": "35857031238136",
+          "decimals": 6,
+          "ui_amount": "35857031.238136",
+          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+        },
+        {
           "ata": "4KZAvwBssDRWcCLrhKSDjZ3W4ahJ2ZnijC6HTdyS8BUU",
           "mint": "pe6RXJPfbSaYxxHNiWbURPU2qs5NsHFtcLVSeLUpump",
           "amount_raw": "250000000000",
@@ -28635,14 +28644,6 @@
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
-          "ata": "6mwLYH4pKfSF9djmRdcj1GJ3i4vng9AGUPSmFC42yB5t",
-          "mint": "8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump",
-          "amount_raw": "36687322091695",
-          "decimals": 6,
-          "ui_amount": "36687322.091695",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
           "ata": "7MebpJigfgGVHaR3ks2skonSDfyiQwRzZfLmndqjBk3b",
           "mint": "CbcyNo7m1amFWqEQm2m4PLv1UNvpcL3C1Ujm6AkzpKoU",
           "amount_raw": "5317175812",
@@ -28664,14 +28665,6 @@
           "amount_raw": "30000000000",
           "decimals": 6,
           "ui_amount": "30000",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
-          "ata": "8iQtoKtjdjYppRpUwAaWcxeR4zH1J543UMXBfgmo265B",
-          "mint": "7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump",
-          "amount_raw": "14312802100346",
-          "decimals": 6,
-          "ui_amount": "14312802.100346",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -28712,6 +28705,14 @@
           "amount_raw": "11560000000",
           "decimals": 6,
           "ui_amount": "11560",
+          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+        },
+        {
+          "ata": "A2BmPnNtBdW8GxBcdFE85oHPpL3f43joZDFg3V2SuvSk",
+          "mint": "7536qC4LEs3W2GtSKbhVGNJSiRfuXJhKVthxsgfkpump",
+          "amount_raw": "48271063157674",
+          "decimals": 6,
+          "ui_amount": "48271063.157674",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -28923,14 +28924,6 @@
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
-          "ata": "H7JNwYt3mWB3oZbEuwvrimXcZN3BZrrSeQhFToAjn3E1",
-          "mint": "6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump",
-          "amount_raw": "36800288693681",
-          "decimals": 6,
-          "ui_amount": "36800288.693681",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
           "ata": "HMBgEB1w3Zb5YGT7BKtpSqVyCWG1wdpBNjPfNCiJpCtv",
           "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
           "amount_raw": "203600031",
@@ -28944,6 +28937,14 @@
           "amount_raw": "2506967",
           "decimals": 6,
           "ui_amount": "2.506967",
+          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
+        },
+        {
+          "ata": "HRLy3aqxC5pNkDPktP3rqkckUphydnhdrhm7CxKxbR95",
+          "mint": "8e7rkycmmQLyAvULWA3x37N18RHo1kdQSTpPxnuhpump",
+          "amount_raw": "50346642892467",
+          "decimals": 6,
+          "ui_amount": "50346642.892467",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         },
         {
@@ -28961,23 +28962,15 @@
           "decimals": 6,
           "ui_amount": "250000",
           "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
-        },
-        {
-          "ata": "HzomJph3B46dyQZkYjmAC3k61JembtNao3BHCdRVheyE",
-          "mint": "7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
-          "amount_raw": "32576254776607",
-          "decimals": 6,
-          "ui_amount": "32576254.776607",
-          "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb"
         }
       ],
-      "account_count": 213
+      "account_count": 211
     },
     {
       "wallet": "95ddWCEqs7bX1vAPFXgAxNKmYkCvpQFiurCk4KWg2AST",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -29075,9 +29068,9 @@
         {
           "ata": "44BWVwY9Hbvm3V6EZznD473ufrqxcKpmQnYXekwViu31",
           "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-          "amount_raw": "52428024",
+          "amount_raw": "413403512",
           "decimals": 6,
-          "ui_amount": "52.428024",
+          "ui_amount": "413.403512",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -29235,9 +29228,9 @@
         {
           "ata": "AhQpSUWGUwEpyYueQDBewYWnF45srebu9odaLJQJopKY",
           "mint": "Bv1a7cEj5aRnJQhMw4kRQqAFesMSd5LwcDnUzq52BMmr",
-          "amount_raw": "27373074851086",
+          "amount_raw": "27382288908258",
           "decimals": 6,
-          "ui_amount": "27373074.851086",
+          "ui_amount": "27382288.908258",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -30055,7 +30048,7 @@
       "wallet": "Fvkc2thk1YcAASdR2gi8uf9n67JW9Dqqr9iRd99MDhoB",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -32237,7 +32230,7 @@
       "wallet": "BaBvWTHsV29nkFXdnDdDCRATnGnp2qitge1ZkaSLeeoh",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -32291,7 +32284,7 @@
       "wallet": "Dx2HdT2RWCXqPGdH964JhzrSGdGMRQVY7n2jEYZt9njF",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -35057,7 +35050,7 @@
       "wallet": "7zs3Cda5C8XWadmFKKfuPyXpo78F5AFY6RXQ3Ec5p9k7",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -35247,7 +35240,7 @@
       "wallet": "8JTUiqPd1BQFhqsjrDxoWn38GnPqzGHiUoaJMJ4Lu5L3",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -35265,9 +35258,9 @@
         {
           "ata": "LE5o5x6ocD1NrEooyAabr5R4GCYyUAApdR42dwrVHb6",
           "mint": "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS",
-          "amount_raw": "5785324",
+          "amount_raw": "6287329",
           "decimals": 8,
-          "ui_amount": "0.05785324",
+          "ui_amount": "0.06287329",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -35365,7 +35358,7 @@
       "wallet": "dnny28GogWLvk9w2aBEAYkjHguc4P7rr9noiv5WjKDN",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -35395,7 +35388,7 @@
       "wallet": "DVFYHVKFYLxws4bV97va6EceVRrKjddHSWYq3is4ad49",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -36765,9 +36758,9 @@
         {
           "ata": "Ho29w6hLtc4RQR1xUzehxbXwnMKQtUcEwTBupFMiMoNW",
           "mint": "3NZ9JMVBmGAqocybic2c7LQCJScmgsAZ6vQqTDzcqmJh",
-          "amount_raw": "12849",
+          "amount_raw": "18662",
           "decimals": 8,
-          "ui_amount": "0.00012849",
+          "ui_amount": "0.00018662",
           "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
         },
         {
@@ -36953,7 +36946,7 @@
       "wallet": "CdMRJEA33ee3JsLjMNkc9LohTkczSpom63vkyRu988qa",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
@@ -37119,7 +37112,7 @@
       "wallet": "DAejzMs5cUeCCENNvapy9KWFwzwegh7LvcgNkZ6hnf1y",
       "kind": "latest",
       "status": "ok",
-      "at": "2026-12-23T17:22:45.830Z",
+      "at": "2026-12-23T23:00:15.190Z",
       "confidence": "estimated",
       "programs": {
         "token": "ok",
